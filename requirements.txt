@@ -1,3 +1,4 @@
+pandas==3.0.3
 numpy==2.5.1
 pandas==3.0.3
 tensorflow-cpu==2.21.0
@@ -7,3 +8,9 @@ scikit-learn==1.5.1
 matplotlib==3.9.1
 seaborn==0.13.2
 nltk==3.8.1
+
+# NOTE: If you encounter TensorFlow / Keras compatibility issues on your platform,
+# try the alternative pinned set below (uncomment the appropriate line and
+# comment out the `tensorflow-cpu` line above):
+# tensorflow-cpu==2.12.0
+# numpy==1.24.4
